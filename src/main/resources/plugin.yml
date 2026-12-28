@@ -1,0 +1,28 @@
+name: PlayerTeams
+prefix: Teams
+version: "${version}"
+main: info.xcharlottex.playerteams.PlayerTeams
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Make a team, share your land and homes with it, and stop hurting each other
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  team:
+    description: Make a team, or open your team's menu
+    usage: /team [help]
+    aliases: [teams]
+    permission: teams.use
+  teamchat:
+    description: Talk to just your team
+    usage: /tc [message]
+    aliases: [tc]
+    permission: teams.use
+permissions:
+  teams.use:
+    description: Make and join teams
+    default: true
+  teams.admin:
+    description: Delete any team with /team delete, and reload the config
+    default: op

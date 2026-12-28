@@ -1,0 +1,84 @@
+# The most players in a team, counting the leader
+# Give a leader a bigger team with the permission teams.size.<number>, like teams.size.8
+max-size: 4
+
+# The most allies each team can have
+max-allies: 3
+
+# Seconds before an invite runs out
+invite-seconds: 120
+
+# Whether teammates can hurt each other in new teams. Leaders can change it with /team pvp
+new-teams-pvp: false
+
+# Whether allies can hurt each other
+ally-pvp: false
+
+# Show the team in front of players' names
+name-tags: true
+
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Teams</white><dark_gray>]</dark_gray>"
+
+# You can use: <team> <player> <rank> <size> <max> <members> <allies> <name>
+# <team-colour> is the team's own colour, and <join> and <accept> are the buttons
+messages:
+  chat: "<dark_gray>[</dark_gray><team-colour><team></team-colour><dark_gray>]</dark_gray> <white><player></white><gray>: <message></gray>"
+  start: "You're not in a team. Make one with <white>/team create \\<name></white>, or ask a friend to invite you."
+  help: "<white>/team</white> open your team's menu<newline><white>/team create <gray>|</gray> join <gray>|</gray> leave</white> start, join or leave a team<newline><white>/team invite <gray>|</gray> kick \\<player></white> choose who's in it (officers)<newline><white>/team home</white> go to the team home, <white>/team sethome</white> to set it (officers)<newline><white>/tc \\<message></white> talk to just the team, or <white>/tc</white> to switch<newline><white>/team promote <gray>|</gray> demote <gray>|</gray> leader \\<player></white> change ranks (leader)<newline><white>/team ally <gray>|</gray> unally \\<team></white> make friends with another team (leader)<newline><white>/team rename <gray>|</gray> colour <gray>|</gray> pvp <gray>|</gray> disband</white> change the team (leader)"
+  created: "Made <team-colour><team></team-colour>. Add people with <white>/team invite \\<player></white>."
+  invited: "<white><player></white> has been invited."
+  invite: "<white><player></white> wants you in <team-colour><team></team-colour>. <join><white>[Join]</white></join>"
+  joined: "<white><player></white> joined <team-colour><team></team-colour>."
+  left: "<white><player></white> left the team."
+  you-left: "You left <team-colour><team></team-colour>."
+  kicked: "<white><player></white> was kicked from the team."
+  you-were-kicked: "You were kicked from <team-colour><team></team-colour>."
+  ranked: "<white><player></white> is now <white><rank></white>."
+  renamed: "The team is now called <team-colour><team></team-colour>."
+  coloured: "The team colour is now <team-colour><name></team-colour>."
+  pvp-on: "Teammates can hurt each other now."
+  pvp-off: "Teammates can't hurt each other now."
+  confirm-disband: "This will get rid of <white><team></white>. Type <white>/team disband</white> again to do it."
+  disbanded: "<team-colour><team></team-colour> has been disbanded."
+  ally-ask: "<team-colour><team></team-colour> wants to be allies. <accept><white>[Accept]</white></accept>"
+  ally-asked: "Asked <team-colour><team></team-colour> to be allies."
+  allied: "You're now allies with <team-colour><team></team-colour>."
+  unallied: "You're not allies with <team-colour><team></team-colour> any more."
+  home-set: "<white><player></white> set the team home. Use <white>/team home</white> to go there."
+  home-deleted: "<white><player></white> deleted the team home."
+  info: "<team-colour><team></team-colour><newline>Members: <white><members></white><newline>Allies: <white><allies></white>"
+  chat-on: "You're talking to just your team now. Type <white>/tc</white> to stop."
+  chat-off: "You're talking to everyone again."
+  no-pvp: "<gray>You can't hurt your team or allies</gray>"
+  no-team: "You're not in a team."
+  already-in-team: "You're already in a team. Leave it first."
+  officer-only: "Only officers and the leader can do that."
+  leader-only: "Only the leader can do that."
+  bad-name: "Team names can only use letters, numbers, - and _, from 2 to 16 long."
+  name-used: "There's already a team called <team-colour><team></team-colour>."
+  bad-colour: "Pick a colour like <white>/team colour aqua</white>."
+  no-player: "<white><player></white> isn't online."
+  already-here: "<white><player></white> is already in your team."
+  has-team: "<white><player></white> is in another team."
+  already-invited: "<white><player></white> already has an invite."
+  full: "The team is full (<white><size></white> players)."
+  no-such-team: "There's no team called <white><team></white>."
+  not-invited: "You need an invite to join <team-colour><team></team-colour>."
+  not-in-team: "<white><player></white> isn't in your team."
+  cant-kick: "You can't kick <white><player></white>."
+  not-yourself: "You can't do that to yourself."
+  already-rank: "<white><player></white> is already <white><rank></white>."
+  leave-alone: "You're the only one here. Use <white>/team disband</white> instead."
+  leave-leader: "Pick a new leader first with <white>/team leader \\<player></white>, or use <white>/team disband</white>."
+  already-allies: "You're already allies with <team-colour><team></team-colour>."
+  not-allies: "You're not allies with <team-colour><team></team-colour>."
+  too-many-allies: "One of the teams already has <white><max></white> allies."
+  leader-offline: "The leader of <team-colour><team></team-colour> isn't online."
+  no-home: "There's no team home yet. An officer can set one with <white>/team sethome</white>."
+  home-claimed: "You can't set the team home in a claim you're not trusted in."
+  needs-homes: "The team home needs Player Homes 0.3.0 or newer on this server."
+  world-gone: "The world for the team home isn't loaded."
+  deleted: "<white><team></white> deleted."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."
